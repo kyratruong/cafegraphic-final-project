@@ -1,18 +1,19 @@
 {
   "expo": {
-    "name": "cafegraphic-final-project",
+    "name": "Cafegraphic",
     "slug": "cafegraphic-final-project",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "cafegraphicfinalproject",
     "userInterfaceStyle": "automatic",
+    "platforms": ["ios", "android", "web"],
     "ios": {
       "icon": "./assets/expo.icon"
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#35251D",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
         "backgroundImage": "./assets/images/android-icon-background.png",
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
@@ -25,6 +26,14 @@
     },
     "plugins": [
       "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "Allow Photo Journal to take photographs for your journal.",
+          "photoPermission": "Allow Photo Journal to select photographs from your library.",
+          "microphonePermission": false
+        }
+      ],
       [
         "expo-splash-screen",
         {
