@@ -1,14 +1,14 @@
-## Cafegraphic
+# Cafegraphic
 
 This is an app where you can log in drinks and treats you have tried at cafes. Take a picture of your treat, describe the taste or add your own review, and save it into your collection of Tasty cafe treats.
 
-# App Features
+## App Features
 
 - Log in
 - Camera and Photo Library
 - Date and GPS Location automatically entered into each card
 - Organize treats into 5 categories: Coffee, Tea, Bakery, Blended, or Other
--
+- Save treats into library
 
 # Welcome to your Expo app 👋
 
